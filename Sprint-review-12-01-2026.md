@@ -36,15 +36,28 @@ This page sumarizes the current deevelopment in progress, and upcoming prioritie
 
 ---
 
+### **⚙️ bugfix infinite coroutines — fixed
+- ✔ Base classes that had this error (Generator and upgrade base) are updated
+🔗 [Issue #44](https://github.com/Interis-mk/Bunnys_Paradise/issues/44)
+
+---
+
 ## 🟡 **In Progress**
 
-### **⚙️ Clicks per second counter — IN PROGRESS**
+### **⚙️ Objective system — IN PROGRESS**
 - ✔ Objective UI in unity editor is done
 - ✔ Objective manager with queue done
 - 🟡 Objective completion logic in late stages of development
 🔗[Issue #17](https://github.com/Interis-mk/Bunnys_Paradise/tree/17-objective-system)
 
+---
 
-* Topdown art is in the works and needs some case specific adjustments (camera needs adjusting, preferably room locked for some scenes)
-* Bugfix van infinite coroutines fixed.
-* voor de rest veel bezig geweest met stages en dus niet meer werk daardoor af.
+### **⚙️ Topdown art — IN PROGRESS**
+- ✔ Floor and Walls + Colliders done 
+- 🟡 Computer, Fridge is in the works
+- 🟡 Camera adjustments and locking for case specific scenes
+🔗 [Issue #50](https://github.com/Interis-mk/Bunnys_Paradise/issues/50)
+🔗 [Issue #24](https://github.com/Interis-mk/Bunnys_Paradise/issues/24)
+---
+
+## 📌 Summary
